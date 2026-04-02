@@ -1,0 +1,28 @@
+### 
+GET http://localhost:8080/sensores
+
+###
+GET http://localhost:8080/sensores/1
+
+###
+POST http://localhost:8080/sensores
+Content-Type: application/json
+
+{
+  "unidade": "Celsius",
+  "valor": 23.5,
+  "local": "Sala A"
+}
+
+###
+PUT http://localhost:8080/sensores/1
+Content-Type: application/json
+
+{
+  "unidade": "Celsius",
+  "valor": 25.0,
+  "local": "Sala B"
+}
+
+###
+DELETE http://localhost:8080/sensores/1

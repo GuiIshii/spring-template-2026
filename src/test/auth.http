@@ -1,0 +1,8 @@
+###
+POST http://localhost:8080/auth
+Content-Type: application/json
+
+{
+  "nomeDeUsuario": "admin",
+  "senha": "123456"
+}
