@@ -1,15 +1,18 @@
-### Listar todos
-GET http://localhost:8080/sensores
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJGQVRFQyBBUEkiLCJzdWIiOiJhZG1pbiIsImV4cCI6MTc3NTE3NzA1M30.YR_gHA2MBGaErfhEb8Aj8BgkY3LhGy4KYxo4JJ7K_hU
+@url = http://localhost:8080/sensores
+@token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJGQVRFQyBBUEkiLCJzdWIiOiJhZG1pbiIsImV4cCI6MTc3NTIwMDMwOH0.Zl7NhMLe6kFPcBRsnHKc24db8kuV1pHyztyo0fle1Xo
 
 ###
-GET http://localhost:8080/sensores/2
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJGQVRFQyBBUEkiLCJzdWIiOiJhZG1pbiIsImV4cCI6MTc3NTE3NzA1M30.YR_gHA2MBGaErfhEb8Aj8BgkY3LhGy4KYxo4JJ7K_hU
+GET {{url}}
+Authorization: Bearer {{token}}
 
 ###
-POST http://localhost:8080/sensores
+GET {{url}}/3
+Authorization: Bearer {{token}}
+
+###
+POST {{url}}
 Content-Type: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJGQVRFQyBBUEkiLCJzdWIiOiJhZG1pbiIsImV4cCI6MTc3NTE3NzA1M30.YR_gHA2MBGaErfhEb8Aj8BgkY3LhGy4KYxo4JJ7K_hU
+Authorization: Bearer {{token}}
 
 {
   "unidade": "Celsius",
@@ -18,9 +21,9 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJGQVRFQyBBU
 }
 
 ###
-PUT http://localhost:8080/sensores/2
+PUT {{url}}/3
 Content-Type: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJGQVRFQyBBUEkiLCJzdWIiOiJhZG1pbiIsImV4cCI6MTc3NTE3NzA1M30.YR_gHA2MBGaErfhEb8Aj8BgkY3LhGy4KYxo4JJ7K_hU
+Authorization: Bearer {{token}}
 
 {
   "unidade": "Celsius",
@@ -29,5 +32,5 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJGQVRFQyBBU
 }
 
 ###
-DELETE http://localhost:8080/sensores/2
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJGQVRFQyBBUEkiLCJzdWIiOiJhZG1pbiIsImV4cCI6MTc3NTE3NzA1M30.YR_gHA2MBGaErfhEb8Aj8BgkY3LhGy4KYxo4JJ7K_hU
+DELETE {{url}}/3
+Authorization: Bearer {{token}}
