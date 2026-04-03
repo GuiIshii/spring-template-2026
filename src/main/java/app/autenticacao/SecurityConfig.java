@@ -28,14 +28,15 @@ public class SecurityConfig {
             .sessionManagement(session -> session
                 .sessionCreationPolicy(SessionCreationPolicy.STATELESS))
             .authorizeHttpRequests(auth -> auth
-                .requestMatchers(HttpMethod.POST, "/auth").permitAll()
+                .requestMatchers("/auth").permitAll()
                 .requestMatchers("/error").permitAll()
                 .anyRequest().authenticated())
-            .addFilterBefore(securityFilter, UsernamePasswordAuthenticationFilter.class);
-
+            .addFilterBefore(securityFilter, UsernamePasswordAuthenticationFilter.class)
+            .httpBasic(basic -> basic.disable())
+            .formLogin(form -> form.disable());
 
         return http.build();
-    }    
+    }
 
     @Bean
     public AuthenticationManager authenticationManager(
